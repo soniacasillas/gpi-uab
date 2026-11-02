@@ -1,37 +1,37 @@
-*Selecció automàtica: 18/10/2026–26/10/2026. Font: Europe PMC.*
+*Selecció automàtica: 25/10/2026–02/11/2026. Font: Europe PMC.*
 
 ### Tema 2 · Seqüenciació
 
 ::: {.weekly-paper}
-#### [Single-molecule and long-read sequencing reveals structural diversity of hepatitis B virus haplotypes including mutations, deletions, and splicing.](https://doi.org/10.1016/j.jviromet.2026.115484)
+#### [TP-PCR combined with long-read sequencing for screening of fragile X syndrome carriers.](https://doi.org/10.1007/s10072-026-09508-0)
 
-<p class="weekly-citation">Takada H, Yamauchi K, Matsuda S, Osawa L, Komiyama Y, Nakakuki N, Muraoka M, Suzuki Y, Sato M, Takano S, Maekawa S, Tsuchiya A, Enomoto N. <em>Journal of virological methods</em> (2026).</p>
+<p class="weekly-citation">Yujiao C, Shanshan L, Meng Z, Aiping M, Xiang W, Yousheng Y, Chenghong Y. <em>Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Hepatitis B virus (HBV) exhibits diverse pathological states during chronic infection. Using rolling circle amplification (RCA)-nanopore long-read sequencing, we analyzed near full-length HBV genomes (approximately 3.2kb) at the single-molecule level from 6 serum samples obtained from 5 patients. Monitoring circulating splicing variants and haplotype dynamics may serve as novel biomarkers for disease understanding. This single-molecule long-read analysis elucidates the molecular basis of HBV quasispecies evolution.
+Results The results showed that LRS could accurately detect CGG repeats in clinical samples (blood and amniotic fluid samples) with premutation (PM). The results of CGG repeats of FMR1 by LRS demonstrated that a history of infertility had PM alleles (29/71 repeats). In addition, LRS demonstrated a 71 bp deletion exon 1 of FMR1 in carrying PM, whereas CGG repeats was lower than 0 via detecting by TP-PCR. Conclusion Our study provides the first evidence of low-proportion mosaicism and microdeletion via LRS method, which may prove to be an option for the additional cases of FXS during pregnancy.
 
 :::
 
 ::: {.weekly-paper}
-#### [Targeted long-read sequencing reveals allele-specific methylation profiles at the GNAS locus in pseudohypoparathyroidism with various etiologies.](https://doi.org/10.1093/jbmr/zjag150)
+#### [De novo assembly of complete Plasmodium falciparum isolate genomes using PacBio HiFi sequencing technology.](https://doi.org/10.1093/g3journal/jkag302)
 
-<p class="weekly-citation">Nakamura S, Narusawa H, Urakawa T, Tanimoto Y, Tsuchiya K, Shimamoto T, Mochizuki T, Mori J, Shoji K, Kawashima S, Okajima M, Yuno A, Komaba H, Nakamura A, Fukami M, Kagami M. <em>Journal of bone and mineral research : the official journal of the American Society for Bone and Mineral Research</em> (2026).</p>
+<p class="weekly-citation">Nyarko PB, Quenu M, Guéry MA, Cohen C, Wagutu GK, Hamilton WL, Girgis ST, Makunin A, McCarthy SA, Lawniczak MKN, Claessens A. <em>G3 (Bethesda, Md.)</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Patients with pseudohypoparathyroidism (PHP) show parathyroid hormone resistance due to reduced Gsα expression. We evaluated allele-specific methylation levels for all CpGs within the GNAS locus together with structural abnormalities using targeted long-read sequencing (T-LRS) in a PHP1A case with a deletion affecting the 3' side A/B-DMR to GNAS exon 1, eight PHP1B cases (three familial cases [maternal STX16 deletion, maternal GNAS duplication, and retrotransposon insertion on the maternal allele], a sporadic case with STX16 deletion, and four epimutation cases [two typical and two atypical methylation patterns]), and an individual with paternal GNAS duplication showing normal phenotype. The case with STX16 deletion and the case with maternal duplication causing elongation of the distance between STX16 and the AS2-DMR showed hypomethylated AS2-DMR, suggesting the incomplete enhancer effect of STX16 on the AS2-DMR. T-LRS is a powerful tool for clarifying methylation pattern regulation in GNAS-DMRs. (300/300).
+Here, we applied PacBio HiFi long-read sequencing to generate high-quality de novo genome assemblies from 43 P. falciparum parasite cultures originating from community cases in The Gambia. We recovered full repertoires of var, rif, and stevor genes and classified them into known subgroups. Together, our results demonstrate that PacBio HiFi sequencing enables accurate assembly of complex P. falciparum genomes from natural infections. This work provides a valuable genomic resource for future studies of parasite evolution, transmission dynamics, and antigenic diversity, and suggests that VSA repertoires can serve as reliable proxies of genetic relatedness across infections.
 
 :::
 
 ::: {.weekly-paper}
-#### [The Genome of an Ocean Wanderer: A High-Quality Long-Read Reference Genome for the Trindade Petrel ( Pterodroma arminjoniana ).](https://doi.org/10.1002/ece3.74568)
+#### [A droplet-based long-read single-cell epigenome sequencing method for the high-throughput profiling of multidimensional regulatory elements within individual cells.](https://doi.org/10.1038/s41421-026-00928-y)
 
-<p class="weekly-citation">Mazzochi MS, Herrera-Trujillo OL, Norris K, Nicoll MAC, Plaza P, Stewart DA, Dias MP, Silva MC, Bugoni L. <em>Ecology and evolution</em> (2026).</p>
+<p class="weekly-citation">Lu J, Chen K, Jia S, Chen G, Yu X, Li W. <em>Cell discovery</em> (2026).</p>
 
 **Abstract summary (English)**
 
-The Trindade petrel ( Pterodroma arminjoniana ) is a procellariiform seabird found on Trindade Island in the South Atlantic Ocean. Here, we use ONT to produce a high-quality long-read reference genome for P. arminjoniana. We also compared the new reference with other Pterodroma genomes using a multispecies-coalescent phylogenomic analysis. Our P. arminjoniana reference genome will be a valuable resource for ecological and evolutionary studies of this species and its close relatives, as well as for comparative genomic research on Procellariiformes more generally.
+With cultured mammalian cells, we demonstrated the ability of dscNanoATAC and dscNanoCUT to detect allele-specific epigenetics, neighboring co-accessibility, and regulatory elements within low-mappability regions. We also applied dscNanoATAC and dscNanoCUT in complex tissues using the mouse brain as an example, and characterized the allele-specific regulation of the imprinting gene Ube3a in neurons, obtaining insights into the mechanisms underlying the pathogenesis of Prader-Willi and Angelman syndrome. With dscNanoCUT, we systematically evaluated the activity of transposon elements and revealed their potential regulatory functions in the mouse brain. This platform may advance our understanding of epigenetic regulation in complex biological systems.
 
 :::
 
@@ -39,35 +39,35 @@ The Trindade petrel ( Pterodroma arminjoniana ) is a procellariiform seabird fou
 ### Tema 3 · Assemblatge
 
 ::: {.weekly-paper}
-#### [A Telomere-to-Telomere Genome Assembly and Demographic History Inference of Ostrya rehderiana.](https://doi.org/10.1093/g3journal/jkag297)
+#### [Integrating pangenome and imputation framework reveals structural variants affecting stature and milk composition traits in French dairy cattle.](https://doi.org/10.1186/s40104-026-01510-y)
 
-<p class="weekly-citation">Cheng WY, Xue TY, Li YY, Wang R, Zhao L, Chen XY. <em>G3 (Bethesda, Md.)</em> (2026).</p>
+<p class="weekly-citation">Naji MM, Sorin V, Grohs C, Fritz S, Klopp C, Faraut T, Boichard D, Boussaha M, Sanchez MP. <em>Journal of animal science and biotechnology</em> (2026).</p>
 
 **Abstract summary (English)**
 
-In this study, we integrated PacBio HiFi, Oxford Nanopore (ONT) long-read sequencing, Hi-C, Illumina resequencing, and RNA-seq data to generate a telomere-to-telomere (T2T) genome assembly and annotation for this species. Based on this T2T genome assembly, we reconstructed historical changes in effective population size using the PSMC model. The results revealed pronounced long-term fluctuations in population size, followed by a recent continuous decline. This study provides an important genomic resource for exploring the mechanisms underlying the endangered status of O. rehderiana offering a foundation for conservation genetics research on plant species with extremely small populations.
+The GWAS results revealed genetic architectures consistent with previous findings and identified 40 genome-wide significant associations between structural variant and key phenotypes. By integrating LR, SR, and SNP genotyping data within a unified pangenome and imputation framework, we demonstrate a scalable strategy to systematically interrogate the contribution of SVs to complex traits. The resulting genetic architectures were highly consistent with previous findings, validating both the robustness and transferability of our approach. Our findings highlight the added value of integrating SVs into routine genomic analyses and provide a scalable framework for incorporating SVs into genomic selection in dairy cattle.
 
 :::
 
 ::: {.weekly-paper}
-#### [High-Quality Annotated ZZ Male Genome Assembly of Eulimnadia texana.](https://doi.org/10.1002/ece3.74547)
+#### [Graph-based pangenome analysis uncovers structural and functional impacts of allopolyploidization events.](https://doi.org/10.1126/sciadv.aea5812)
 
-<p class="weekly-citation">Ediriweera C, Weeks SC. <em>Ecology and evolution</em> (2026).</p>
+<p class="weekly-citation">Loegler V, Friedrich A, Schacherer J. <em>Science advances</em> (2026).</p>
 
 **Abstract summary (English)**
 
-In many animals, sexual differences are predominantly determined by sex chromosomes and therefore understanding the underlying evolutionary mechanisms that affect these chromosomes is crucial. In Eulimnadia texana, both Z and W chromosomes are found in homogametic form (i.e., ZZ and WW) retarding the buildup of deleterious recessive alleles thereby keeping these chromosomes in the "proto-sex chromosome" stage of evolutionary development. In the current study, we generate PacBio HiFi sequencing data from a ZZ male, construct a contamination-filtered de novo genome assembly, and then scaffold this assembly against the WW hermaphrodite reference. Together with its gene annotation, this scaffold-level ZZ genome complements the WW assembly and enables future comparative analyses of the Z and W proto-sex chromosomes.
+Here, we integrated subgenome-resolved assemblies with population-scale genomic and transcriptomic datasets to characterize SV distribution and functional impact at the species level. Leveraging a reference graph pangenome, we detected 5972 unique SVs across 1060 isolates. Functional association analysis revealed that 27.5% of SVs locally influence gene expression. These findings underscore allopolyploidization as a driver of structural and functional genomic diversification, highlighting the value of graph-based approaches in dissecting complex genome evolution.
 
 :::
 
 ::: {.weekly-paper}
-#### [A chromosome-level genome assembly of Amaranthus spinosus provides insights into its evolution and invasion.](https://doi.org/10.1002/ps.71410)
+#### [Comparative genomic analysis of Mycobacterium kansasii reveals population structure, virulence-associated gene profiles, and pangenome dynamics.](https://doi.org/10.1016/j.meegid.2026.106050)
 
-<p class="weekly-citation">Deng Y, Cao L, Cheng Z, Wei S, Chen Y, Sun J, Xing L. <em>Pest management science</em> (2026).</p>
+<p class="weekly-citation">Sribunrueang W, Chitcharoen S, Phoksawat W, Hiengrach P, Sawaswong V, Faksri K, Sirichoat A. <em>Infection, genetics and evolution : journal of molecular epidemiology and evolutionary genetics in infectious diseases</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Results We generated a chromosome-level genome assembly of Amaranthus spinosus comprising 17 chromosomes, with a genome size of 420.11 Mb and 98.0% BUSCO completeness. Selective sweep analyses identified candidate genes involved in environmental adaptation, with the two Africa populations showing enrichment of adenosine triphosphate (ATP) binding cassette (ABC) transporters and stress-response genes. Conclusion The chromosome-level genome and genome-wide SNPs generated in this study provides insights into the invasion history and adaptive evolution of Amaranthus spinosus. These resources establish a valuable foundation for functional investigation of invasive traits and may facilitate the development of genomics-informed strategies for monitoring and managing invasive Amaranthus weeds. © 2026 Society of Chemical Industry.
+Mycobacterium kansasii is a clinically important nontuberculous mycobacterial pathogen; however, its genomic diversity remains underrepresented in Southeast Asia. We analyzed 200 confirmed M. kansasii genomes, comprising six clinical isolates from northeastern Thailand, 193 public genomes, and one reference genome, to contextualize the Thai isolates and characterize conserved and variable genomic features. These findings expand the genomic representation of M. kansasii from Thailand and places these isolates within the currently available global genomic context. Larger, geographically representative, phenotype-linked clinical and environmental collections are required to clarify population structure and the biological significance of variable genomic features.
 
 :::
 
@@ -75,35 +75,35 @@ Results We generated a chromosome-level genome assembly of Amaranthus spinosus c
 ### Tema 4 · Anotació i transcriptòmica
 
 ::: {.weekly-paper}
-#### [Whole-transcriptome single-cell spatial landscape of instability in human carotid atherosclerosis.](https://doi.org/10.1093/cvr/cvag253)
+#### [DirectClean: artifact-aware preprocessing and read rescue for Oxford Nanopore direct-cDNA transcriptome sequencing.](https://doi.org/10.1093/nargab/lqag132)
 
-<p class="weekly-citation">Byun JH, Cao Y, Harutyunyan AS, Oikonomopoulos S, Ragoussis J, Veinot JP, Papacostas Quintanilla H, Daskalopoulou SS. <em>Cardiovascular research</em> (2026).</p>
+<p class="weekly-citation">Guo Q, Li Y, Yang R. <em>NAR genomics and bioinformatics</em> (2026).</p>
 
 **Abstract summary (English)**
 
-We lastly profiled ∼90,000 paired peripheral blood mononuclear cells (PBMCs) to assess the plaque macroenvironment. Ligand-receptor interaction analyses within CCL and CXCL-mediated pathways revealed enhanced immune-stromal signaling between PBMC-derived monocytes and plaque-resident VSMCs in the unstable plaque group, with coordinated chemokine-driven interactions indicating a shift toward VSMC- and T-lymphocyte mediated recruitment of circulating immune cells. These results demonstrate that carotid plaque instability is driven by spatially coordinated expansion of inflammatory VSMCs and effector immune cells within the plaque and from the circulation, with a shift from predominantly innate immune-dominant characteristics in stable plaques toward adaptive immune-enriched responses in unstable conditions. This integrated single-cell and spatial transcriptomic approach refines an integrated immune-stromal framework linking local plaque remodeling with systemic immune activation, highlighting key tissue-resident and circulating contributors to instability and establishing a foundation for mechanism-informed diagnostics and targeted therapeutic strategies beyond stenosis severity.
+We developed DirectClean, an artifact-aware preprocessing and read-rescue framework integrating strand orientation, artifact removal, and junction-level splitting of recoverable chimeric reads. Benchmarking across four direct-cDNA datasets showed consistently higher read and base retention with DirectClean than with Pychopper. Semi-synthetic validation demonstrated accurate rescue of adapter-associated and A/T-rich chimeric reads, and matched real-data analyses showed no enrichment of novel transcript models in split-derived reads relative to matched untouched reads. DirectClean provides a reproducible, openly available framework for artifact-aware preprocessing of direct-cDNA transcriptomes and improves the reliability of downstream isoform and fusion analyses.
 
 :::
 
 ::: {.weekly-paper}
-#### [Transcriptomic analysis reveals enhanced host inflammatory responses associated with TNF-α/NF-κB signaling pathway during infection with the ASFV CN/SC/2019 pA104R-K5R.](https://doi.org/10.1016/j.virusres.2026.199822)
+#### [Fish-derived soluble cues remodel the transcriptome of Aeromonas salmonicida in marine environments.](https://doi.org/10.1016/j.micpath.2026.108913)
 
-<p class="weekly-citation">Lan X, Chen Y, Zhang Z, Yang J, Hao R, Li X, Sun H, Liao Y, Tian Z, Guan G, Niu Q, Yin H. <em>Virus research</em> (2026).</p>
+<p class="weekly-citation">Vasquez I, Machimbirike VI, Paramanathan T, Cao T, Santander J. <em>Microbial pathogenesis</em> (2026).</p>
 
 **Abstract summary (English)**
 
-In this study, we examined the mechanism by which the pA104R mutant strain enhances ASFV replication in the host at the transcriptome level. The results also suggested that ASFV CN/SC/2019 pA104R-K5R induced distinct transcriptional changes in multiple innate immune-related genes. Additionally, the ELISA results demonstrated a higher level of inflammation in cells infected with the mutant strain. It also offers important theoretical support for elucidating ASFV pathogenic mechanisms.
+We investigated the response of a highly virulent A. salmonicida strain to seawater and fish-derived cues using dialysis bags that physically separated bacteria from lumpfish (Cyclopterus lumpus) while allowing exposure to soluble host-derived compounds. Immersion challenge with 106 CFU/mL of A. salmonicida for 40 min resulted in 100% lumpfish mortality within 14 days, confirming susceptibility to waterborne infection. The pASAL5-encoded type III secretion system showed an induction-dominated response to seawater and component-specific modulation by fish-derived cues. These findings demonstrate that seawater initiates transcriptional remodeling of environmental and virulence-associated functions before direct host contact, while host-derived cues further modify metabolic, transport, and T3SS-associated responses.
 
 :::
 
 ::: {.weekly-paper}
-#### [Transcriptomic profiling of laying hen livers in relation to advanced ages and interaction with early life-rearing conditions.](https://doi.org/10.1016/j.ygeno.2026.111329)
+#### [Transcriptome and DNA methylome profiling reveal molecular responses of bovine blastocysts to trophectoderm biopsy and post-biopsy vitrification.](https://doi.org/10.1016/j.theriogenology.2026.118296)
 
-<p class="weekly-citation">Cossard GG, Hubert A, Degalez F, Lagoutte L, Allain C, Lebez B, Ferry A, Becot L, Burlot T, Bertrand-Michel J, Pitel F, Zerjal T, Lagarrigue S. <em>Genomics</em> (2026).</p>
+<p class="weekly-citation">Feng X, Dong J, Ayantoye JO, Kolachi HA, Wang Y, Zhang Y, Wan P, Wang C, Zhao X. <em>Theriogenology</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Extending hens' productive lifespan is a key goal for the layer industry to improve economic sustainability and reduce environmental impact. We investigated age-associated changes in hepatic gene expression in laying hens at conventional and extended culling ages, reared in floor or cage systems during early life, to assess how ageing affects liver transcriptome and how early-life rearing conditions interact with liver ageing. Using differential expression analysis, co-expression network analysis, and hierarchical clustering, we found that hepatic ageing was characterised by a transcriptional shift away from pathways related to lipid and cholesterol metabolism, bile acid synthesis, and lipid export, toward increased expression of genes involved in immune signalling, fatty acid oxidation, DNA damage response, and cellular stress responses, accompanied by a greater involvement contribution of regulatory long non-coding RNAs. Older hens also displayed greater heterogeneity in their transcriptomic ageing trajectories, reflecting distinct patterns of metabolic and immune remodelling among individuals.
+Trophectoderm biopsy and post-biopsy vitrification are used in bovine embryo selection and cryopreservation, but their molecular effects remain incompletely understood. We investigated associated transcriptomic and DNA methylation changes in individual bovine blastocysts. Biopsy was associated with transcriptional and epigenetic remodeling, and vitrification with broader metabolic, intercellular-signaling, and cellular-stress alterations. These candidate responses need functional validation and may help refine embryo biopsy and cryopreservation protocols.
 
 :::
 
@@ -111,35 +111,35 @@ Extending hens' productive lifespan is a key goal for the layer industry to impr
 ### Tema 5 · Evolució genòmica
 
 ::: {.weekly-paper}
-#### [Can Repeated Reductive Genome Evolution Across Archaeplastida Explain Volatility in Traits?](https://doi.org/10.1002/ggn2.70048)
+#### [Comparative genomics and phenotypic characterization revealing Staphylococcus gallinarum SP6 as a promising candidate starter culture for salted shrimp paste.](https://doi.org/10.1007/s00203-026-05295-6)
 
-<p class="weekly-citation">Kunz CF, Baştürk MN, de Vries J, Chen H. <em>Advanced genetics (Hoboken, N.J.)</em> (2026).</p>
+<p class="weekly-citation">Nguyen CT, Hoang PQ, Van Le M, Le DH, Nguyen MTQ, Nguyen DH, Ta TTT, Vu THN, Chu NH, Phi QT, Quach NT. <em>Archives of microbiology</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Genome sequencing efforts have covered phylodiverse Archaeplastida, the lineage of plants and algae that bears primary plastids. In this perspective, we examine evidence for recurrent genome contraction across photosynthetic eukaryotes, focusing on red algae, the ancestry of land plants, and subsequent diversification within embryophytes. Recent studies suggest that ancestors of modern lineages often possessed larger and more complex gene repertoires than their descendants. We argue that repeated cycles of genome expansion and reduction have generated substantial trait volatility, making gene loss a central driver of eukaryotic evolutionary innovation and diversification.
+Staphylococcus gallinarum is a coagulase-negative staphylococcal species commonly found in fermented foods; however, mechanisms underlying its adaptation, safety, and functional role remain poorly understood. Comparative genomic analysis showed that SP6 has the smallest genome (2.8 Mb; 33.1% GC content) among the compared S. gallinarum genomes that display an open pan-genome. Exposure to 120 mM H2O2 resulted in decreased intracellular thiol levels and differential transcript changes, with an apparent increase in katA, no significant change in bshA, and a decrease in brxA relative to the untreated control. These findings support further evaluation of S. gallinarum SP6 for starter-culture applications.
 
 :::
 
 ::: {.weekly-paper}
-#### [Chromosome-level phylogenomics and genome evolution of the grape family.](https://doi.org/10.1038/s41477-026-02442-1)
+#### [Expanded comparative genomics supports labial gland disease viruses as a distinct and deeply divergent lineage within Naldaviricetes.](https://doi.org/10.1128/jvi.01093-26)
 
-<p class="weekly-citation">Wang X, Sun J, Wang J, Zhang X, Chen S, Jin J, Zhang X, Khan FS, Wang K, Mei J, Zheng W, Guo L, Sun H, Liu C, Abe-Kanoh N, Ye W, Guo L. <em>Nature plants</em> (2026).</p>
+<p class="weekly-citation">Jiang S, Gong S, Gu Y, Hu J, Chen H. <em>Journal of virology</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Here we conduct evolutionary genomic analyses of Vitaceae by generating chromosome-level genome assemblies, placing Ampelopsis closer to Parthenocissus and Vitis. Pan-3D genome analysis reveals that structural variants contribute to A/B compartment and topologically associated domain variation, exhibiting structural variant clearance at topologically associated domain boundaries. We show that Helitron transposons drive expansion and regulate expression of nucleotide-binding leucine-rich repeat disease resistance genes in Vitis, and discover a nucleotide-binding leucine-rich repeat gene VbRpv35 from wild grape Vitis bellula, whose heterologous expression enhances downy mildew resistance in Vitis vinifera. Together, we provide phylogenomic insight into grapevine genome evolution and valuable resources for improving grapevines and understanding angiosperm evolution.
+Here, we expanded LGDV members by mining public arthropod genome assemblies and sequencing field-collected ants. In this study, we identified five novel LGDV genomes from four different ant species. This study expands the known diversity of ant-associated naldaviricetes. The broad congruence between sequence- and structure-informed phylogenies highlights the value of structure-informed approaches for resolving deep relationships among highly divergent large dsDNA viruses.
 
 :::
 
 ::: {.weekly-paper}
-#### [A Gap-Free Telomere-to-Telomere Genome Assembly of Talaromyces marneffei Strain B33c Provides Insights into Chromosomal Architecture and Comparative Genomics.](https://doi.org/10.1007/s11046-026-01105-1)
+#### [Comparative genomics of seven Tenacibaculum maritimum isolates from farmed Atlantic salmon (Salmo salar), Atlantic halibut (Hippoglossus hippoglossus), and lumpfish (Cyclopterus lumpus) in Canada and Norway reveals conserved features.](https://doi.org/10.1371/journal.pone.0361557)
 
-<p class="weekly-citation">Zhou X, Zheng Y, Jiang Z, Karki S, Pan K, Zheng D, Li X, Huang L, Liu G, Ling J, Tsui CKM, Cao C. <em>Mycopathologia</em> (2026).</p>
+<p class="weekly-citation">Lagadec E, Gulla S, Småge SB, Pino-Martinez E, Solheim K, Handeland SO, Nylund A. <em>PloS one</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Here, we combined PacBio HiFi sequencing with Oxford Nanopore and Hi-C validation to generate a gap-free, telomere-to-telomere genome assembly of strain B33c, a 1984 clinical isolate from China. Comparative synteny analyses showed a largely conserved chromosome-scale backbone within T. marneffei, alongside isolate-specific rearrangement-like patterns. Orthogroup profiling revealed a widely shared gene-family repertoire with isolate-specific variation, as illustrated by differences in the functional enrichment profiles of the ATCC 18224- and B33c-specific orthogroup sets. Overall, the B33c T2T assembly expands genomic resources for T. marneffei and provides additional strain-specific information for comparative studies of genome organization and evolution.
+In this study, we characterized seven newly sequenced T. maritimum isolates recovered from farmed Atlantic salmon (Salmo salar), Atlantic halibut (Hippoglossus hippoglossus), and lumpfish (Cyclopterus lumpus) in British Columbia (Canada) and Norway, including the first complete genome of T. maritimum isolated from Atlantic salmon in Norway. Comparative genomic analysis revealed the presence of a complete Type IX secretion system (T9SS) and the canonical gliding-associated machinery. We also identified a largely conserved repertoire of candidate T9SS substrates and several major host-interaction proteins. This study expands the available genomic resources for T. maritimum and highlights the importance of integrating genomic and environmental surveillance to improve tenacibaculosis management in aquaculture systems.
 
 :::
 
@@ -147,35 +147,35 @@ Here, we combined PacBio HiFi sequencing with Oxford Nanopore and Hi-C validatio
 ### Tema 6 · Variació i paleogenòmica
 
 ::: {.weekly-paper}
-#### [Integrative post-GWAS analysis prioritizes interferon-linked regulatory and splicing-associated variants at the TNFSF10 locus in systemic lupus erythematosus.](https://doi.org/10.1016/j.ygeno.2026.111331)
+#### [Genome-wide association study integrated with transcriptomic validation reveals polygenic architecture of Vibrio parahaemolyticus resistance in hybrid abalone (Haliotis discus hannai ♀ × H. fulgens ♂).](https://doi.org/10.1016/j.fsi.2026.111807)
 
-<p class="weekly-citation">Hung KS, Tzeng HT, Lui SW, Lyu JH, Chen HC, Yang YT, Chang YT, Liu FC, Hsu TS, Chyuan IT. <em>Genomics</em> (2026).</p>
+<p class="weekly-citation">Fan C, Gan H, Zhao Z, Wang L, Yao Y, Li L, Wang Y, Zhang Z. <em>Fish &amp; shellfish immunology</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Systemic lupus erythematosus (SLE) is a genetically complex autoimmune disease characterized by interferon-driven immune dysregulation. Here, we performed an integrative post-GWAS analysis using SLE GWAS summary statistics from the Taiwan Precision Medicine Initiative, combined with pathway enrichment, motif annotation, population-specific linkage disequilibrium, GTEx eQTL/sQTL profiling, public SLE RNA-seq, GWAS-QTL colocalization, and chromatin regulatory datasets. Interferon-related genes IRF5, IRF8, and STAT4 showed putative regulatory links to TNFSF10 and population-dependent allele-frequency and linkage-disequilibrium patterns. Together, these findings support an integrative genomic framework for prioritizing candidate regulatory and splicing-associated features at the TNFSF10 locus in SLE.
+Vibrio parahaemolyticus is a major bacterial pathogen threatening abalone aquaculture, yet the genetic basis of host resistance remains poorly understood. Here, we combined a controlled challenge test, super genotyping-by-sequencing (Super-GBS), genome-wide association study (GWAS), and RT-qPCR to investigate resistance to V. parahaemolyticus in DF(Green Pacific hybrid abalone, Haliotis discus hannai ♀ × H. fulgens ♂, DF)abalone. Their coordinated involvement suggests that resistance to V. parahaemolyticus is mediated by an integrated immune-response network rather than by a single gene or pathway. Overall, this study demonstrates that resistance to V. parahaemolyticus in DF abalone is a complex polygenic trait and provides valuable genomic resources and candidate markers for the development of disease-resistant breeding strategies.
 
 :::
 
 ::: {.weekly-paper}
-#### [SLC20A2 Intragenic Structural Variants as a Cause of Primary Brain Calcification.](https://doi.org/10.1002/mds.70576)
+#### [Pangenomics as a framework for discovering structural variants underlying cold tolerance in chilli pepper.](https://doi.org/10.1007/s00425-026-05201-w)
 
-<p class="weekly-citation">Xiao WH, Zuo DD, Zheng ZH, Chen YF, Guo XX, Fang MK, Yao XP, Su HZ, Cheng XW, Wang N, Zhao M, Chen WJ, Fang L, Li JL, Zeng YH. <em>Movement disorders : official journal of the Movement Disorder Society</em> (2026).</p>
+<p class="weekly-citation">Ahmad SS, Nawaz MA, Can W, Zhao Y, Xin L, Chen R. <em>Planta</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Background Intragenic structural variants of SLC20A2 remain poorly characterized in primary brain calcification (PBC). Results We identified three intragenic SLC20A2 structural variants: exon 2-3 and exon 5 tandem duplications in F1 and F3, respectively, and a complex exon 2-3 inverted insertion in F2. F1 and F3 showed aberrant, frameshift-generating transcripts, and F3 showed reduced SLC20A2 mRNA and protein. Conclusions Our study expands the spectrum of intragenic SLC20A2 structural variation in PBC and highlights the value of copy number variation analysis and LRS in genetically unresolved individuals. © 2026 International Parkinson and Movement Disorder Society.
+Pangenomics-based structural variant discovery offers a transformative framework to resolve missing cold-tolerance heritability in chilli pepper and accelerate climate-resilient cultivar development. Based on cross-species evidence from rice, barley, and tomato pangenome studies, we propose four SV mechanisms predicted to underlie the GanZi cold-tolerance advantage: (1) regulatory SVs in promoters of CaMYB80, CBF/DREB (DREB, Dehydration-Responsive Element-Binding protein), and CaICE1; (2) copy number variations (CNVs) in antioxidant gene families (CaSOD (Superoxide Dismutase), CaCAT (Catalase), CaAPX (Ascorbate Peroxidase)) and the chlorophyll biosynthesis gene CaALAD (δ-Aminolevulinic Acid Dehydratase); (3) transposable element insertions creating novel regulatory elements in osmolyte biosynthesis genes (P5CS (Δ1-Pyrroline-5-Carboxylate Synthase), BADH (Betaine Aldehyde Dehydrogenase)); and (4) chromosomal inversions coordinating master cold-regulator gene clusters. We outline a pangenome construction strategy (15-17 genomes, PacBio/Nanopore long-read sequencing, 18-24 months, $650K-$980K) followed by SV-GWAS on 200-500 accessions to identify 10-25 high-impact SVs. The proposed structural variant mechanisms remain to be experimentally confirmed in pepper and represent a testable research agenda for the chilli pepper genomics community.
 
 :::
 
 ::: {.weekly-paper}
-#### [Dissecting the genetic basis of rice husk silica content and morphology using GWAS.](https://doi.org/10.1007/s00425-026-05211-8)
+#### [Conditional-prevalence correction for liability-scale analyses of covariate-adjusted binary GWAS.](https://doi.org/10.1371/journal.pgen.1012348)
 
-<p class="weekly-citation">Kordi M, Bidgoli FJ, Farrokhi N, Ingvarsson PK, Ahmadikhah A. <em>Planta</em> (2026).</p>
+<p class="weekly-citation">Chen S. <em>PLoS genetics</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Main conclusion Our findings reveal a complex genetic architecture underlying rice husk silica traits, identifying key QTLs, candidate genes, and epistatic interactions with potential applications in rice breeding and silica valorization. The candidate genes in the definition of RH silica-related traits are involved in growth and development (zinc finger protein, esterase SGNH hydrolase-type domain-containing protein, glycosyltransferase), heavy metal detoxifying and transporting (ABC transporter, BTB domain-containing protein, heavy metal transport/detoxification protein domain-containing protein, ankyrin repeat domain-containing), stress response (genes coding for chitinase, peroxidases, polyphenoloxidases, β-1,3-glucanase, phenylalanine ammonia-lyase, superoxide dismutase, ascorbate peroxidase, glutathione reductase, catalase, lipoxygenase, glucanase, F-box protein, NB-ARC domain-containing protein, thylakoid membrane phosphoprotein), and transcription regulation (MYB transcription factor, TCP domain-containing protein). Haplotype analysis identified haplogroups qSBL91 and qTH31 for two traits of SBL (length of silica blocks) and TH (height of the silica thorns). An analysis of epistatic interactions among candidate SNPs identified 18 significant SNP-SNP interactions between cytochrome P450, glycosyl hydrolases, laccases, zinc finger, and bHLH.
+Adjustment for heritable covariates in genome-wide association studies of disease can induce collider bias, creating spurious genetic associations. We derive this conversion under a Gaussian liability model for small genetic effects. We characterize how this factor depends on variation in disease risk across covariate values and extend the derivation to case-control sampling. These results link existing collider-bias corrections to estimation of direct liability effects and clarify the interpretation of covariate-adjusted associations in population and case-control studies.
 
 :::
 
