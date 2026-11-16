@@ -1,5 +1,6 @@
 ### Butlletins publicats
 
+- [16/11/2026](updates/2026-11-16.html) · 14 articles
 - [09/11/2026](updates/2026-11-09.html) · 13 articles
 - [02/11/2026](updates/2026-11-02.html) · 15 articles
 - [26/10/2026](updates/2026-10-26.html) · 15 articles

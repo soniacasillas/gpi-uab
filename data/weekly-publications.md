@@ -1,37 +1,26 @@
-*Selecció automàtica: 01/11/2026–09/11/2026. Font: Europe PMC.*
+*Selecció automàtica: 08/11/2026–16/11/2026. Font: Europe PMC.*
 
 ### Tema 2 · Seqüenciació
 
 ::: {.weekly-paper}
-#### [Integrated optimization of experimental and computational workflows improves genome recovery in long-read gut metagenomics.](https://doi.org/10.1128/msystems.01138-26)
+#### [Analyzing epigenetic modifications at sample-specific CpG loci in long-read data using a likelihood-based framework in bsseq.](https://doi.org/10.1093/bioinformatics/btag821)
 
-<p class="weekly-citation">Hu Y, Sun L, Huang Y, Jiang F, Tong X, Yang J, Ju Y, Yang Z, Liufu S, Hu Y, Ma W, Guo R, Li W, Zhang T, Zhu X, Zhang Z. <em>mSystems</em> (2026).</p>
+<p class="weekly-citation">Hansen SB, Hansen KD, Limborg MT. <em>Bioinformatics (Oxford, England)</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Short-read metagenomic sequencing has been widely applied in microbial research due to its high quality and decreasing cost. To address this challenge, we systematically evaluated and optimized the long-read metagenomic workflow, from sample processing to computational assembly, using the CycloneSEQ platform.IMPORTANCEOur results suggest that upstream experimental protocols are important contributors to long-read metagenomic performance within the evaluated framework. Assembly benchmarking further showed that integrating matched long-read (CycloneSEQ) and short-read (DNBSEQ) data sets provided a favorable balance across multiple evaluation dimensions. In our fecal metagenomic data set, long-read-first assembly followed by short-read polishing showed strong overall performance when recovery, contiguity, and sequence accuracy were considered together, although workflow performance remained metric dependent.
+Summary DNA in CpG context is often epigenetically modified in vertebrate genomes which increases their mutation rate. Here, we present a read-based likelihood framework for identifying reference and non-reference CpG loci with high precision and sensitivity in single-molecule long-read sequencing data from Nanopore and PacBio platforms. Installation instructions and a user guide for long-read analysis and likelihood-based filtering of CpG loci are available on Bioconductor https://www.bioconductor.org/packages/release/bioc/html/bsseq.html. Supplementary information Supplementary data are available at Bioinformatics online.
 
 :::
 
 ::: {.weekly-paper}
-#### [Defining the Hybrid Glycophorin Haplotypes of the MNS Blood Group System Using Long-Read Sequencing.](https://doi.org/10.3343/alm.2026.0280)
+#### [Rapid genotyping of Salmonella using Oxford Nanopore-only sequencing for outbreak investigation.](https://doi.org/10.1093/jambio/lxag275)
 
-<p class="weekly-citation">Wei L, Lopez GH, Flower RL, Fu W, Wen J, Jia S, Ji Y. <em>Annals of laboratory medicine</em> (2026).</p>
-
-**Abstract summary (English)**
-
-We aimed to define the haplotype sequences of MNS hybrid genes using long-read sequencing. Methods We analyzed 28 genomic DNA samples with known genotypes and/or phenotypes, including 19 samples harboring hybrid glycophorin genes. Results High-quality sequences of 43 haplotypes, including 14 GYPA*M, 6 GYPA*N, 2 GYPB*S, 15 GYPB*s, and six hybrid glycophorin ( GYP*Mur, GYP*HF, GYP*Bun, GYP*Hop, GYP*Sch, and GYP*Vw ) haplotypes, were well defined. The haplotypes obtained in this study provide a valuable resource for accurate molecular genotyping of the MNS blood group system.
-
-:::
-
-::: {.weekly-paper}
-#### [Progress and disparities in fungal genomics in the long-read era.](https://doi.org/10.1038/s41588-026-02790-w)
-
-<p class="weekly-citation">Kroll E, Zoclanclounon YAB, Urban M, Hill R, Hammond-Kosack KE. <em>Nature genetics</em> (2026).</p>
+<p class="weekly-citation">Souque C, Debech N, Kirkeleite I, Alfsnes K, Børud B, Naseer U, Brandal LT. <em>Journal of applied microbiology</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Fungal genomics has expanded rapidly over the past three decades, yet this growth has been phylogenetically uneven and many taxonomic gaps persist. Here we review the field from early efforts such as the Fungal Genome Initiative to the current era of third-generation long-read sequencing and compile publicly available assemblies to quantify trends in contiguity, completeness, long-read adoption and taxonomic representation. We argue that fungal genomics has moved from a period of data scarcity to one in which the principal constraints are taxonomic bias, inconsistent annotation, sparse metadata and the interpretation of complex genome structure. We therefore identify priorities for the fungal community, including coordinated efforts to close major taxonomic gaps, improved repository metrics to facilitate the identification of high-quality assemblies and standardized genome annotation, which is lacking for most assemblies.
+In this study, we tested the performance of Oxford Nanopore-only sequencing for core genome multilocus sequence typing (cgMLST) of Salmonella during outbreak investigations. Methods and results We sequenced 40 Salmonella isolates from six different serovars from historical outbreak-associated and sporadic cases from Norway with Illumina and Oxford Nanopore technologies. We found accurate genotyping could be obtained in as early as five hours of sequencing, leading to a colony-to-result turnaround time of around 24 hours. Conclusions As of R10.4.1 flowcells and v.4.3.0 basecalling models, Nanopore-only sequencing is a viable and rapid alternative to Illumina for Salmonella genotyping during outbreak investigations, offering comparable results in a faster turnaround time.
 
 :::
 
@@ -39,35 +28,35 @@ Fungal genomics has expanded rapidly over the past three decades, yet this growt
 ### Tema 3 · Assemblatge
 
 ::: {.weekly-paper}
-#### [MaizeGP: An open graph-based maize pangenome platform for integrative multi-scale exploration of structural variation.](https://doi.org/10.1111/jipb.70439)
+#### [A chromosome-level genome assembly of Dorysthenes granulosus provides insights into detoxification gene family evolution in Cerambycidae.](https://doi.org/10.1093/dnares/dsag019)
 
-<p class="weekly-citation">Jia N, Kuang X, Wang Y, Song W, Du Y, Guo Y, Guo Y, Yi C, Ma Z, Chen S, Fu J, Liu W. <em>Journal of integrative plant biology</em> (2026).</p>
+<p class="weekly-citation">Jin JF, Zhu WJ, Ye ML, Qiao JM. <em>DNA research : an international journal for rapid publication of reports on genes and genomes</em> (2026).</p>
 
 **Abstract summary (English)**
 
-MaizeGP, an interactive graph-based pangenome platform, integrates structural variation from 48 diverse maize genomes with functional annotations and visualization tools. MaizeGP enables multi-scale exploration of genomic variation across individual loci, gene families, and trait associations. This accessible resource supports future investigation of maize genome diversity and its biological implications.
+Dorysthenes granulosus is a polyphagous cerambycid pest of many economically important crops, whose root-feeding larvae can cause lodging and plant death under severe infestations. Here, we present a chromosome-level genome assembly of D. granulosus generated using PacBio HiFi reads, Hi-C, and Illumina sequencing. Notably, manual annotation revealed marked expansions in key detoxification and transport gene families, including cytochrome P450s, carboxylesterases, UDP-glycosyltransferases, and ATP-binding cassette transporters. This genome provides a valuable resource for understanding the biological adaptations of D. granulosus and facilitates the development of effective control strategies for wood-boring pests.
 
 :::
 
 ::: {.weekly-paper}
-#### [Leveraging human pangenome for improved somatic variant detection.](https://doi.org/10.1016/j.xgen.2026.101419)
+#### [Decomposition of the S. aureus pangenome reveals evolving genetic repertoire associated with adaptation and virulence.](https://doi.org/10.1371/journal.pcbi.1014910)
 
-<p class="weekly-citation">Fu Q, Xin Z, Miao B, Zhang W, Kong N, Tang Z, Ruttenberg A, Albracht DC, Belter EA, Garza JE, Tomlinson C, Mehinovic E, Shen J, Zhuo X, Dong S, Johnson BK, Majewski MF, Palmer T, Jang HJ, Cheng Y, Li Z, Lawson HA, Lindsay T, Li D, Fulton R, Shen H, Jin SC, SMaHT Network Assembly/Pangenome Working Group, Macias-Velasco JF, Wang T. <em>Cell genomics</em> (2026).</p>
+<p class="weekly-citation">Chauhan SM, Palsson BO, Monk JM. <em>PLoS computational biology</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Somatic variant detection is technically challenging due to low variant allele fractions, the confounding presence of germline variation, and reference bias. Here, we benchmarked somatic variant detection using GRCh38, graph-based pangenomes, and pangenome-inferred DSAs with a HapMap mixture dataset and the COLO829 melanoma cell line. Furthermore, personalized pangenomes partially reconstruct donor-specific genomic content, improving accuracy, reducing germline contamination, and enabling detection of events in loci absent or poorly represented in GRCh38. These findings demonstrate that graph-based and personalized pangenomes are effective strategies for enhancing somatic variant detection compared with GRCh38.
+Here, we show that non-negative matrix factorization decomposes the accessory pangenome of 1,398 curated Staphylococcus aureus genomes into 24 additive gene modules ("phylons") that cleanly separate lineage-defining components from mobile genetic element repertoires, achieving 90% reconstruction accuracy with 96% precision. The additive representation, where each genome equals a primary lineage phylon plus one or more mobilome phylons, recovers known biology (clonal complex structure, immune evasion cluster types) and reveals previously uncharacterized structure, including multiple horizontal transfer events linking the CC30 and hybrid ST239 pandemic lineages. Annotation-independent validation with geNomad confirmed that 75-96% of mobilome phylon gene instances physically reside within prophage regions across all 1,398 genomes, while coordinate-level analysis of the remainder revealed prophage boundary effects, chromosomally integrated elements, and composite mobilome architecture rather than false assignments. The generalization of this framework from Escherichia coli and Enterobacter to Staphylococcus aureus - species with fundamentally different pangenome structures - establishes non-negative matrix factorization as a scalable, organism-agnostic approach for resolving the modular architecture of bacterial pangenomes.
 
 :::
 
 ::: {.weekly-paper}
-#### [Telomere-to-telomere assemblies of Glycine soja and Glycine max uncover novel genomic features of soybean.](https://doi.org/10.1093/plcell/koag338)
+#### [A haplotype-resolved genome assembly of Cardamine amara.](https://doi.org/10.1038/s41597-026-08540-1)
 
-<p class="weekly-citation">Shen Y, Fang D, Zhang J, Huang Y, Wang X, Liu C, Chen T, Zhang Q, Tan X, Zheng M, Li S, Ma X, Yang C, Liu Y, Duan S, Ji A, Yang X, Shang J, Wei T, Tian Z. <em>The Plant cell</em> (2026).</p>
+<p class="weekly-citation">Sandean R, Šlenker M, Renner D, Šrámková G, Zozomová-Lihová J, Marhold K, Mandáková T, Yant L. <em>Scientific data</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Achieving complete, gap-free genome assemblies remains a central challenge in genomics, particularly for repeat-rich plant genomes. Here, we assembled gap-free T2T nuclear genomes together with complete mitochondrial and chloroplast genomes for the wild soybean (Glycine soja) SoyW02 and the cultivated soybean (Glycine max) Zhonghuang 13. We further developed a de novo pipeline for identifying tandem duplication gene clusters, enabling systematic analyses of transcriptional and protein sequence divergence, and experimentally demonstrating expression and functional diversification between two duplicated oxidosqualene cyclases. Together, these assemblies establish a foundation for investigating the evolution and functional organization of repetitive genomic regions and will facilitate future soybean functional genomics and molecular breeding.
+The genus Cardamine (Brassicaceae) includes several well-established model species widely used in evolutionary biology, ecology, and developmental studies. Here, we present two chromosome-scale, haplotype-resolved genome assemblies for a C. amara individual from Velký Rečkov, Czech Republic, generated using 444-fold PacBio HiFi long-read data and 320-fold Hi-C data. Comparative analyses confirmed a major pericentromeric inversion between C. amara and C. hirsuta and revealed large structural variants even between haplomes within this single heterozygous individual. These high-quality assemblies provide essential genomic references that will enable deeper insights into genome structure, evolution, and adaptation across the diverse Cardamine genus.
 
 :::
 
@@ -75,35 +64,35 @@ Achieving complete, gap-free genome assemblies remains a central challenge in ge
 ### Tema 4 · Anotació i transcriptòmica
 
 ::: {.weekly-paper}
-#### [How sex shapes transcriptome evolution in the songbird brain.](https://doi.org/10.1093/evolut/qpag168)
+#### [De novo transcriptome and immunoinformatic analyses identify putative allergen-associated proteins in Oyster mushrooms.](https://doi.org/10.1002/jsfa.71233)
 
-<p class="weekly-citation">Miller-Crews I, Lipshutz SE, Fulton B, Bertram J, Hahn MW, Rosvall KA. <em>Evolution; international journal of organic evolution</em> (2026).</p>
+<p class="weekly-citation">Chugh R, Handa V, Upadhyay AK. <em>Journal of the science of food and agriculture</em> (2026).</p>
 
 **Abstract summary (English)**
 
-We applied these features to brain transcriptomes of 10 songbird species, half of which convergently evolved obligate cavity-nesting, an element of reproductive ecology linked to sex-specific changes in competitive behavior. We find that the degree of sex-bias-measured as male:female expression ratio for each gene-evolves twice as fast on the Z chromosome versus autosomes, but Z gene expression does not evolve at different rates among sexes. Finally, the degree of sex-bias in gene expression evolves more quickly along obligate-cavity nesting lineages, suggesting that sex-specific selection may shape the evolution of brain sex differences, or lack thereof. Together, these results provide new insights into the interplay between sex and gene expression evolution.
+The aim of this study was to identify putative allergen-associated proteins using an integrated omics approach combining high-throughput RNA sequencing, de novo transcriptome assembly, differential gene expression (DGE) analysis, and immunoinformatics. The assembled transcripts were searched against curated-allegen database to shortlist allergen-associated candidates, which were further cross-referenced with the list of DGE genes showing upregulated expressions. This study establishes a transcriptome-based resource of putative allergen-associated proteins in P. florida and L. sajor-caju. The integration of differential gene expression analysis with immunoinformatics and structural analyses provides insights into potential mushroom allergenicity and a foundation for future experimental validation and food safety assessment. © 2026 Society of Chemical Industry.
 
 :::
 
 ::: {.weekly-paper}
-#### [Estradiol concentration at estrus is associated with the uterine luminal transcriptome in the subsequent luteal phase in beef cows.](https://doi.org/10.1152/physiolgenomics.90104.2026)
+#### [Integrated cytological and transcriptomic analysis of male sterility in a Brassica rapa × Orychophragmus violaceus hybrid allodiploid.](https://doi.org/10.1007/s00299-026-04043-w)
 
-<p class="weekly-citation">Silva FACC, Martins T, Sponchiado M, Rocha CC, Pohler K, Peñagaricano F, Binelli M. <em>Physiological genomics</em> (2026).</p>
+<p class="weekly-citation">Rahman MM, Zhu F, Ochiel D, Huangfu Y, Sha L, Liu J, Ali A, Shi G, Xie Z, Zhang B, Wei X, Wei F. <em>Plant cell reports</em> (2026).</p>
 
 **Abstract summary (English)**
 
-The uterine environment influences early embryonic development, affecting the establishment of pregnancy. The concentrations of estradiol at estrus ranged from 1.14 to 7.62 pg/mL and averaged 4.14 ± 0.62 pg/mL. Overall, the greater concentration of estradiol was negatively associated with genes related to cell proliferation and positively associated with genes involved in cell differentiation on day 4, negatively associated with transcription and translation-related processes and positively associated with pathways involved in the modulation of Toll-like receptor cascades and in cytokines responsible for regulating immune responses on day 7, and negatively associated with integrin-linked kinase signaling on day 14 (Benjamini-Hochberg adjusted P-value ≤ 0.05). In summary, the concentration of estradiol at estrus is associated with a long-lasting alteration in gene expression of uterine luminal epithelial cells despite all cows displaying estrus and having spontaneous ovulation.
+Integrated cytological and transcriptomic analyses suggest that male sterility in a Brassica rapa × Orychophragmus violaceus allodiploid is associated with meiotic irregularities, altered spindle organization, impaired pollendevelopment, and changes in reproductive gene expression. In particular, bHLH66, GSL5, UAM1, UAM2, Ca2⁺-ATPase9, PIP5K6, PIP5K6-2, ANN7, EXO70B1, ACTIN-1, ACTIN-11, MYOSIN-8, KIN-14O, and SMC4 showed reduced expression in one or both parental comparisons, whereas SEC15B was increased relative to both parents. NPG1 and DYAD showed contrasting expression patterns between the two parental comparisons. Together, the cytological and transcriptomic data show that male sterility in this intergeneric hybrid is accompanied by severe meiotic abnormalities, defective pollen development, and extensive transcriptional reprogramming, providing candidate cellular processes and genes for further investigation.
 
 :::
 
 ::: {.weekly-paper}
-#### [SCAN: a cross-species single-cell transcriptome resource for domestic animals-revealing divergent spermatogenesis in avian and mammalian systems.](https://doi.org/10.1186/s40104-026-01526-4)
+#### [Advances in norovirus research: Leveraging host transcriptomes to uncover infection mechanisms.](https://doi.org/10.1016/j.virol.2026.111143)
 
-<p class="weekly-citation">Li Y, Wei Q, Li G, Li R, Li Z, Wang X, Zhang L, Guo Y, Sun G, Li W, Li Z, Tian Y, Kang X, Tian Z, Wang G, Wang Y, Liu Q. <em>Journal of animal science and biotechnology</em> (2026).</p>
+<p class="weekly-citation">Wall H, Vinjé J, Chhabra P. <em>Virology</em> (2026).</p>
 
 **Abstract summary (English)**
 
-In addition, to demonstrate the utility of the platform, we used SCAN to perform a cross-species single-cell comparison of spermatogenesis between avian and mammalian species. These observations suggest that the late stages of chicken spermatogenesis may employ a metabolic strategy distinct from that of mammals, but the underlying mechanisms remain to be validated by functional experiments. This study provides a unified and standardized resource platform (SCAN) for livestock single-cell data, greatly facilitating data access, cell annotation, and downstream biological exploration, thereby enabling downstream biological discovery-as exemplified by the spermatogenesis study presented in this research. The SCAN database is freely and permanently available at http://www.scanimalsdb.bio-zz.cn.
+Human norovirus is a prevalent cause of acute gastroenteritis globally, causing sporadic cases and outbreaks that result in significant morbidity and mortality, especially impacting the very young and the elderly. We also detail considerations and limitations of transcriptional methodologies. We conclude with a summary of discoveries made possible by leveraging transcriptome sequencing in human norovirus models. Host-virus interactions dictate the outcome of viral infections, and a comprehensive understanding of the host transcriptional response during human norovirus infection will enable better treatment development and vaccine design.
 
 :::
 
@@ -111,35 +100,35 @@ In addition, to demonstrate the utility of the platform, we used SCAN to perform
 ### Tema 5 · Evolució genòmica
 
 ::: {.weekly-paper}
-#### [Functional divergence within mulberry-associated Pantoea ananatis: Insights from comparative genomics and host-contact metabolomics.](https://doi.org/10.1080/21505594.2026.2749997)
+#### [Species-rich and genomically diverse: Comparative genomics reveals how fusions, fissions, and sex chromosomes have shaped beetle evolution.](https://doi.org/10.1371/journal.pgen.1012371)
 
-<p class="weekly-citation">Yuan T, Yang P, Huang X, Li R, Liu Y, Huang M, Li J, Yi H, Liu J. <em>Virulence</em> (2026).</p>
+<p class="weekly-citation">Tally DG, Pittman C, Bracewell RR. <em>PLoS genetics</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Pantoea ananatis is a widely distributed plant-associated bacterium that can exhibit contrasting ecological functions, ranging from plant-beneficial activities to pathogenicity. Here, we characterized 18 mulberry-associated P. ananatis isolates using phenotypic assays and selected Pa-6 and YSFJ as representatives of two predominant functional types for comparative genomic and host-contact metabolomic analyses. Comparative genomic analyses revealed differences in accessory-gene content, plasmid composition, and strain-specific homologous clusters. These results document contrasting host-associated phenotypes and provide genomic and metabolic context for further investigation, while the contributions of individual loci and phylogenetic background remain unresolved.
+Here, we analyzed 190 chromosome-level genome assemblies spanning 39 families and 16 superfamilies to characterize genome diversity, evaluate the conservation of ancestral linkage groups (Stevens elements), identify neo-sex chromosomes, and explore the role of repetitive elements in driving karyotypic change. Our results reveal that beetle genomes are highly diverse, varying substantially in genome size, chromosome number, GC content, and transposable element (TE) composition. Using synteny-based approaches across beetles, we identified 37 species (approximately 19.5%) having patterns consistent with neo-sex chromosomes, a substantially higher frequency than previous estimates. These findings help establish beetles as a promising system to uncover the evolutionary forces that maintain and disrupt ancestral linkage groups and drive the formation of neo-sex chromosomes.
 
 :::
 
 ::: {.weekly-paper}
-#### [Decoding the first complete chloroplast genome of the Amazonian oleaginous microalga Ankistrodesmus falcatus: architecture, codon usage, and comparative genomics within the Sphaeropleales.](https://doi.org/10.1007/s00425-026-05215-4)
+#### [Evolution of 3D Genome Organization: Mechanisms, Regulation, and Comparative Genomics.](https://doi.org/10.1146/annurev-animal-031325-044117)
 
-<p class="weekly-citation">Castro JC, Maddox JD, Estrada R, Diaz KF, Castro CG, Cobos M. <em>Planta</em> (2026).</p>
+<p class="weekly-citation">Zhang Y, Trop E, Ma J. <em>Annual review of animal biosciences</em> (2026).</p>
 
 **Abstract summary (English)**
 
-This study reports the first complete chloroplast genome of the Amazonian oleaginous microalga Ankistrodesmus falcatus: a 139,633 bp circular, quadripartite plastome with 100 unique genes, canonical chlorophyte gene content, putatively trans-spliced psaA and rpl32, and an intron-encoded LAGLIDADG homing endonuclease (crel). The plastome shows strong AT-biased codon usage that exceeds expectations from GC3-driven mutation alone, suggesting additional non-mutational factors such as selection. Here, we assembled and characterized the complete A. falcatus chloroplast genome from PacBio and Illumina reads (mean depths 178× and 292 ×). This first plastome for the genus supports future phylogenomic and biotechnological research on this oleaginous microalga.
+How 3D genome architecture varies across species, how it is encoded by molecular mechanisms and genomic sequence, and how it shapes animal evolution are questions that have become tractable only recently. Here we review recent progress in 3D genome evolution, tracing how chromosome territories, polarized chromosome arrangements, compartments, and topologically associating domains have diversified across lineages. We examine the molecular and sequence determinants of this diversification, including condensin II, CCCTC-binding factor, alternative insulators, repetitive sequences, and large-scale chromosome rearrangements, and consider how architectural change may influence gene regulation, phenotypic divergence, and speciation. Finally, we discuss phylogeny-aware statistical models, sequence-to-contact map predictors, and emerging multimodal foundation models as complementary computational frameworks for identifying conserved and lineage-specific folding patterns, prioritizing sequence changes with predicted architectural effects, and generating testable evolutionary hypotheses.
 
 :::
 
 ::: {.weekly-paper}
-#### [Comparative genomics and machine learning reveal antimicrobial resistance landscapes, population structures, and geographic signatures of pork-associated Salmonella Derby across major producing countries.](https://doi.org/10.1007/s11274-026-05385-z)
+#### [Mitochondrial genome evolution in Noctuidae: codon usage bias, nucleotide composition, and phylogenetic relationships among major agricultural pests.](https://doi.org/10.1080/24701394.2026.2759686)
 
-<p class="weekly-citation">Chen Z, Cui M. <em>World journal of microbiology &amp; biotechnology</em> (2026).</p>
+<p class="weekly-citation">Saldamando-Benjumea CI. <em>Mitochondrial DNA. Part A, DNA mapping, sequencing, and analysis</em> (2026).</p>
 
 **Abstract summary (English)**
 
-This study aimed to compare antimicrobial resistance (AMR) landscapes, population structures, and geographic genomic signatures. We analyzed all publicly available pork-associated genomes in the National Center for Biotechnology Information Pathogen Detection database (January 2025) from China (n = 235), France (n = 83), Mexico (n = 38), and the United States (n = 109), using co-occurrence and pairwise association analyses, core-genome phylogeny, and a random forest classifier trained on pan-genome gene presence/absence. These findings show strong country-level genomic structuring in pork-associated S. Derby, with implications for global surveillance and source attribution.
+The family Noctuidae includes agricultural pests that vary in geographic distribution and host range. This study analyzed 30 mitogenomes representing 14 noctuid species; Ostrinia nubilalis (Crambidae) served as the phylogenetic outgroup. A neutrality regression based on species means revealed a modest positive association between GC3 and GC12 ( R 2 = 0.3201; p = 0.03494), although it could not distinguish the respective contributions of mutation and selection. Whether their ecological traits relate to this pattern remains requires broader taxonomic sampling and ecological data in future investigations.
 
 :::
 
@@ -147,15 +136,37 @@ This study aimed to compare antimicrobial resistance (AMR) landscapes, populatio
 ### Tema 6 · Variació i paleogenòmica
 
 ::: {.weekly-paper}
-#### [Genome-Wide Association Study Meta-Analysis of Central Serous Chorioretinopathy.](https://doi.org/10.1001/jamaophthalmol.2026.4427)
+#### [Cross-Trait Genome-Wide Association Study Identifies Shared Genetic Architecture Between Inflammatory Bowel Disease and Hidradenitis Suppurativa.](https://doi.org/10.2147/ccid.s627508)
 
-<p class="weekly-citation">Chen L, Kim SHF, Truong B, Rämö JT, Gorman BR, van Dijk EHC, Brinks J, Nikopensius T, Choi SH, Kajanne R, Mehtonen J, Kaarniranta K, Sobrin L, Kurki M, Yzer S, Wu WC, Turunen JA, Segrè AV, Mercader JM, Huerta A, Daly MJ, Palotie A, Ellinor PT, Boon CJF, Iyengar SK, Peachey NS, Natarajan P, Rossin EJ, VA Million Veteran ProgramFinnGen Study. <em>JAMA ophthalmology</em> (2026).</p>
+<p class="weekly-citation">Wen W, Ding Y, Chen T, Luo Q, Shen P, Liao C, Jin H, Zhang L. <em>Clinical, cosmetic and investigational dermatology</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Importance The pathophysiology of central serous chorioretinopathy (CSC) remains incompletely understood, and there is ongoing debate regarding the origin of primary dysfunction. The relevance of the genetic findings was demonstrated by building a CSC genetic risk score and applying it to the UK Biobank (UKB). Results The meta-analysis identified 10 risk loci reaching the genome-wide threshold (P Conclusions and relevance Convergent genetic evidence supports CSC as a primary disorder of the sclera and choroidal vasculature with retinal pigment epithelium changes likely representing a downstream consequence. Integrative post-GWAS analysis pointed to complement regulation (CFH, CD46), vascular integrity and endothelial cell signaling (PTPRB, TNFRSF10A, NOTCH4, PREX1), and scleral extracellular matrix biology (TGFB1) as important in CSC.
+IBD, including UC and CD, showed significant genetic correlations with HS. Tissue enrichment analysis showed that the pleiotropic mechanisms primarily involved Whole Blood, Spleen, Small Intestine Terminal Ileum, and Adipose Visceral Omentum. Our findings provide new insights into the shared genetic architecture between IBD and HS, identify candidate pleiotropic loci and associated genes, and reveal potential underlying mechanisms. These findings provide clues for further investigation into the genetic links between the two diseases.
+
+:::
+
+::: {.weekly-paper}
+#### [Benchmarking genome-wide association study causal gene prioritization for drug discovery.](https://doi.org/10.1038/s44386-026-00091-0)
+
+<p class="weekly-citation">Ji C, Kerrebijn I, Arbabi K, Schipper M, Wainberg M. <em>npj drug discovery</em> (2026).</p>
+
+**Abstract summary (English)**
+
+Drug discovery is costly, with billions spent on failed trials. We evaluated the performance of GWAS causal gene prioritization methods from the Open Targets consortium by cross-referencing their predictions with drug trial outcomes for 445 diseases. We found that neither expression quantitative trait locus colocalization nor Open Targets' locus-to-gene (L2G) score outperformed the simple nearest-gene method at prioritizing which genes would become approved drug targets. Our findings inform the use of genetic evidence in drug discovery.
+
+:::
+
+::: {.weekly-paper}
+#### [Genetic dissection of carcass composition and fat deposition traits in a Pekin duck × Liancheng White duck F₂ population using univariate and cross-trait GWAS.](https://doi.org/10.1016/j.psj.2026.108113)
+
+<p class="weekly-citation">Chen X, Yang Y, Ye S, Zhai M, Gong P, Pu Y, Tian M, Jiang X, Zhang S, Qian Y, Wang L. <em>Poultry science</em> (2026).</p>
+
+**Abstract summary (English)**
+
+Single-trait and multi-trait genome-wide association studies (C-GWAS) were performed on 18 carcass- and growth-related traits in a Pekin duck × Liancheng White duck F₂ population (n = 242; slaughtered at 70 d) using 12.8 million SNPs. Single-trait GWAS identified major-effect loci for carcass weight and half-eviscerated weight on chromosome 2 (104.68 Mb), for leg muscle weight on chromosome 2 (57.91 Mb), and for abdominal fat weight and skin fat thickness on chromosome 3 (88.46 Mb), revealing heterogeneous genetic architectures ranging from major-effect variants to polygenic backgrounds; the broad signal intervals were consistent with long-range LD in the F₂ population. Tissue-specific eQTL colocalization identified liver (33471 pairs) and muscle (29426 pairs) as the primary effector tissues, with MLH3 showing pleiotropic signals across multiple tissues, NGEF exhibiting muscle-specific enrichment, and PINK1 dominant in liver. These findings demonstrate the utility of C-GWAS for dissecting pleiotropic genetic architectures in poultry and provide a prioritized resource for genetic improvement of duck carcass traits.
 
 :::
 
 
-S’han recuperat **13** referències no duplicades. Cada resum és una selecció automàtica de 3–4 frases de l’abstract en anglès. Els recursos complementaris només s’afegeixen quan estan registrats i vinculats inequívocament a l’article. Les cerques són públiques a `scripts/update_publications.py`.
+S’han recuperat **14** referències no duplicades. Cada resum és una selecció automàtica de 3–4 frases de l’abstract en anglès. Els recursos complementaris només s’afegeixen quan estan registrats i vinculats inequívocament a l’article. Les cerques són públiques a `scripts/update_publications.py`.
