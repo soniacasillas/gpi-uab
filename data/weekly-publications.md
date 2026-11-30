@@ -1,37 +1,37 @@
-*Selecció automàtica: 15/11/2026–23/11/2026. Font: Europe PMC.*
+*Selecció automàtica: 22/11/2026–30/11/2026. Font: Europe PMC.*
 
 ### Tema 2 · Seqüenciació
 
 ::: {.weekly-paper}
-#### [Analytical validation and implementation of a targeted long-read ONT sequencing assay for the identification of fungal pathogens from primary specimens.](https://doi.org/10.1016/j.diagmicrobio.2026.117754)
+#### [Multisite Evaluation of an Amplification-based Nanopore Sequencing Solution to Analyze Challenging Clinically Relevant Variants in Genes Associated with Hereditary Diseases.](https://doi.org/10.1016/j.jmoldx.2026.10.010)
 
-<p class="weekly-citation">Tadros M, Gharabaghi F, Lau L, Marshall C, Campigotto A. <em>Diagnostic microbiology and infectious disease</em> (2026).</p>
+<p class="weekly-citation">Filipovic-Sadic S, Parker CA, Mihailovic MK, Milligan JN, Pendse ND, Turner JM, Borel SL, Le V, Markulin T, Janovsky JW, Killinger BJ, Deshotel MJ, Reading NS, Fredrickson EK, Ji Y, Close D, Wright J, Williams M, Barrie ES, Martin KE, Gray SM, Haynes BC, Hall B. <em>The Journal of molecular diagnostics : JMD</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Invasive fungal infections (IFIs) are serious diseases with significant morbidity and mortality in immunocompromised patients. In this work, we summarize the analytical validation of a targeted Oxford Nanopore Technologies (ONT)-based sequencing assay, in comparison with targeted Sanger sequencing as a reference method, for the identification of fungal pathogens in clinical specimens. This study showed that the targeted fungal ONT sequencing assay had performance comparable to Sanger sequencing. Because relative read abundance can be affected by PCR amplification bias, it should not be interpreted as a direct measure of tissue fungal burden.
+Carrier screening for hereditary conditions is challenged by genes with complex genomic architecture, where short-read sequencing can fail to detect clinically relevant variants. This study evaluated a modular, amplification-based nanopore sequencing workflow across five laboratories for comprehensive analysis of such loci. This multisite evaluation suggests that targeted long-read sequencing can consolidate complex variant detection into a single workflow, supporting more complete variant assessment and streamlined laboratory workflows for carrier screening. The consistent performance observed across geographically distinct laboratories supports the feasibility of broader clinical implementation and standardization of testing for technically challenging carrier screening genes.
 
 :::
 
 ::: {.weekly-paper}
-#### [Long-read nanopore sequencing: A rapid and highly accurate approach for IGHV gene analysis in chronic lymphocytic leukaemia.](https://doi.org/10.1111/bjh.70963)
+#### [PacBio HiFi long-read sequencing enables full-length haplotype reconstruction of the G6PD gene.](https://doi.org/10.1007/s11033-026-13205-8)
 
-<p class="weekly-citation">Del Peso Santos T, Rabbani L, Ioannou A, Österholm C, Hägerstrand D, Mansouri L, Rosenquist R. <em>British journal of haematology</em> (2026).</p>
+<p class="weekly-citation">Liu F, Zeng W, He M, Yang Y, Zhao Y, Wang K, Yang W, Yang J, Zhang J. <em>Molecular biology reports</em> (2026).</p>
 
 **Abstract summary (English)**
 
-The somatic hypermutation (SHM) status of the immunoglobulin heavy variable (IGHV) gene is a key prognostic and predictive biomarker in chronic lymphocytic leukaemia (CLL). Here, we present an integrated workflow for multiplexed long-read nanopore sequencing of full-length IGHV-IGHD-IGHJ rearrangements, leveraging recent advances in sequencing chemistry and base calling. Comparative analysis demonstrated high concordance with Illumina-based results for IGHV-IGHD-IGHJ gene usage and SHM status. In summary, these findings establish long-read sequencing as a rapid, accurate and cost-effective method for full-length IGHV gene SHM assessment, supporting its implementation in routine clinical diagnostics.
+Background Glucose-6-phosphate dehydrogenase (G6PD) deficiency is a common X-linked enzymopathy with extensive allelic heterogeneity and variable clinical severity, particularly in heterozygous females. This study reconstructed full-length G6PD haplotypes using long-read sequencing and characterized their genetic architecture and phasing determinants. Results PacBio HiFi sequencing yielded high-quality reads (N50, 10,513 bp) at deep coverage and identified 70 variants. This approach provides a foundation for genotype-phenotype studies, although its clinical utility for diagnosis, genetic counseling, and pharmacogenomics requires validation in larger cohorts integrating quantitative enzyme activity and clinical outcomes.
 
 :::
 
 ::: {.weekly-paper}
-#### [Adaptive sampling: information-guided selection for targeted long-read sequencing and epigenetic studies.](https://doi.org/10.1007/s10142-026-02134-1)
+#### [Long-read nanopore sequencing of autism susceptibility genes: an exploratory study in adults with autism spectrum disorder.](https://doi.org/10.1186/s12920-026-02512-5)
 
-<p class="weekly-citation">Lapka H, Poniatowska-Rynkiewicz P, Zmienko A. <em>Functional &amp; integrative genomics</em> (2026).</p>
+<p class="weekly-citation">Wieting J, Jahn K, Bleich S, Frieling H, Deest M. <em>BMC medical genomics</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Adaptive sampling (AS) is a unique feature of nanopore sequencing that enables real-time enrichment or depletion of target molecules during the sequencing run based on their initial sequence information. In this review, we summarize the principles of AS-based sequencing, explain the enrichment- and depletion-mode strategies and discuss factors affecting its performance. We further highlight the growing body of studies demonstrating the utility of AS across a diverse range of applications, such as metagenomic and microbiome research, structural variant characterization and discovery, studying repeat expansion disorders, integrated genetic and epigenetic profiling or transcriptome analysis. As nanopore sequencing continues to mature and become a standard analysis approach in many laboratories, AS is likely to evolve from a specialized enrichment strategy into a routine component of genomic, epigenomic, and transcriptomic workflows.
+Background This exploratory pilot study explores the feasibility of long-read nanopore whole-genome sequencing for the descriptive characterization of autism susceptibility genes in adults with late-diagnosed autism spectrum disorder (ASD) without intellectual disability or language impairment. SVs and CpG island methylation of autism susceptibility genes listed in the Simons Foundation Autism Research Initiative (SFARI) Human Gene Database were compared descriptively between groups, with methylation analyzed in group-wise pooled data. Results Using exploratory thresholds, 27 CpG islands showed potential methylation differences (≥ 5%) between the pooled groups, the largest (32.5%, driven by 5-methylcytosine) in a CpG island in exon 2 of the HLA-DRB1 gene; smaller differences were found, among others, in DLGAP2, DPP6, GABRB3 and CACNA1A. The findings are hypothesis-generating and require replication in larger cohorts.
 
 :::
 
@@ -39,35 +39,35 @@ Adaptive sampling (AS) is a unique feature of nanopore sequencing that enables r
 ### Tema 3 · Assemblatge
 
 ::: {.weekly-paper}
-#### [Chloroplast genome assemblies and expanded maternal phylogeny of wild Brassica species to advance their conservation and the pre-breeding of related crops.](https://doi.org/10.1007/s00122-026-05439-8)
+#### [The Near Telomere-to-Telomere Genome Assembly of Wild Passion Fruit Reveals the Genetic Mechanism Underlying Strong Stem Rot Resistance.](https://doi.org/10.1002/advs.78970)
 
-<p class="weekly-citation">Taylor CM, Deniot G, Huteau V, Boudet M, Legeai F, Bourdais A, Falentin C, Coriton O, Lodé-Taburel M, Maillet L, Hadj-Arab H, Ilardi V, Troia A, Geraci A, Nelson MN, Rousseau-Gueutin M. <em>TAG. Theoretical and applied genetics. Theoretische und angewandte Genetik</em> (2026).</p>
+<p class="weekly-citation">Liang F, Yu W, He Q, Jiang W, Zhang H, Wei C, Fang T, Li Y, Du H, Zeng L. <em>Advanced science (Weinheim, Baden-Wurttemberg, Germany)</em> (2026).</p>
 
 **Abstract summary (English)**
 
-To address this limitation, we sequenced, assembled, and annotated the complete chloroplast genomes of 39 Brassica accessions representing 20 currently accepted wild Brassica species. Additionally, we constructed the most comprehensive molecular phylogeny of Brassica to date, revealing new insights into taxonomic relationships, including identification of B. deflexa as the most probable maternal progenitor of allotetraploid B. balearica, plus phylogenetic relationships of recently discovered (B. tardarae) or still uncharacterized wild Brassica (B. bourgeaui). Lastly, we characterized the vernalization requirement of the sequenced accessions and evaluated their ability to produce self-seeds. This foundation will directly enable more efficient conservation, characterization, and deployment of Brassica CWRs in crop improvement programs.
+By integrating multi-omics data, we constructed a presence/absence variation (PAV)- and non-PAV-associated LGG-specific immune regulatory network upon Rhizoctonia solani infection. Furthermore, through genetic mapping of a hybrid population derived from LGG and a susceptible passion fruit cultivar, we identified an LGG-specific homozygous 144-bp insertion in the PmERF4 promoter. Genetic and molecular analyses demonstrated that PmERF4 directly activates the expression of four tandemly duplicated PmRPP13C genes (encoding NLR immune receptors) unique to LGG, ultimately enhancing stem rot resistance. Collectively, these results provide new insights into the resistance mechanisms in wild passion fruit and valuable genetic resources for breeding disease-resistant passion fruit cultivars.
 
 :::
 
 ::: {.weekly-paper}
-#### [Chromosome-level genome assembly of the Korean wheat cultivar Keumkang.](https://doi.org/10.1038/s41597-026-08617-x)
+#### [A chromosome-level genome assembly of the Toco Toucan Ramphastos toco (Aves, Ramphastidae).](https://doi.org/10.1038/s41597-026-08658-2)
 
-<p class="weekly-citation">Kim JH, Kadam SK, Choi C, Jung JG, Kim JS, Kim MH, Jung HJ, Jeon D, Shim D. <em>Scientific data</em> (2026).</p>
+<p class="weekly-citation">Mota-Souza G, Xu L, Kretschmer R, Liehr T, Cioffi MB. <em>Scientific data</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Bread wheat (Triticum aestivum L.) cultivar Keumkang is a major winter wheat grown across the Korean Peninsula, where its early heading, strong adaptation to temperate monsoon climates, and desirable grain quality make it a central genotype in regional breeding programs. Here, we report a high quality, chromosome-scale reference genome assembly for T. aestivum cv. Using PacBio HiFi, Oxford Nanopore, and Omni-C sequencing, we assembled a 14.54 Gb genome with a contig N50 of 79.13 Mb after removing organelle reads prior to assembly. As the first chromosome-scale genome generated for a commercially cultivated Asian wheat variety, Keumkang v1.1 provides a valuable genomic resource for dissecting agronomic traits, supporting regional breeding efforts, and advancing comparative genomics in hexaploid wheat.
+The Toco Toucan, Ramphastos toco (Piciformes, Ramphastidae), is an iconic Neotropical bird, yet no high-quality reference genome has previously been available for this lineage. Here, we present the first chromosome-level genome assembly for R. toco, generated using Oxford Nanopore long reads, Hi-C, DNA short-read, and RNA sequencing. Satellite DNA mapping combined with repeat-based prediction identified putative centromeric regions for 52 chromosomes, whereas telomeric repeats were detected in 56 of the 57 assembled chromosomes, supporting the high structural completeness of the assembly. As the first chromosome-level genome for the family Ramphastidae, this resource provides a robust foundation for future studies of avian genome evolution, chromosome biology, and conservation genomics.
 
 :::
 
 ::: {.weekly-paper}
-#### [Chromosome-level genome assembly of a marine diatom Phaeodactylum tricornutum CCMP1327.](https://doi.org/10.1128/mra.00574-26)
+#### [Cis genetic variation drives gene expression changes in the E. coli and P. aeruginosa pangenomes.](https://doi.org/10.1038/s44320-026-00245-2)
 
-<p class="weekly-citation">Li W, Wei D, Lin W, Luo J. <em>Microbiology resource announcements</em> (2026).</p>
+<p class="weekly-citation">Damaris BF, Vu TH, Zietek M, Heroven AK, Erdmann J, Typas A, Häussler S, Galardini M. <em>Molecular systems biology</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Phaeodactylum tricornutum is a model diatom capable of biosynthesizing fucoxanthin and eicosapentaenoic acid (EPA). Here, we present the de novo genome assembly of Phaeodactylum tricornutum CCMP 1327. The 30.53 Mb genome, which was assembled into 26 chromosomes, features a guanine-cytosine (GC) content of 48.73%, contains 9,422 protein-coding genes, and shows 96% completeness.
+In this study, we assembled two genomic and transcriptomic datasets for Escherichia coli (N = 117) and Pseudomonas aeruginosa (N = 413) and identified associations between genetic variants in cis regulatory regions and recorded gene expression variation. We partly validated the associations in-silico and in-vitro for E. coli, reinforcing the difficulty of identifying a single mechanism generating gene expression diversity. We then investigated the relevance of regulatory variants in explaining the variability in antimicrobial resistance in both species using two additional publicly available datasets, identifying a large number of these variants across antimicrobial compounds. This work, which is the first cis-eQTL study for bacterial species, confirms the role of genetic variation in often overlooked regions of bacterial genomes in influencing molecular and clinically relevant phenotypes.
 
 :::
 
@@ -75,35 +75,35 @@ Phaeodactylum tricornutum is a model diatom capable of biosynthesizing fucoxanth
 ### Tema 4 · Anotació i transcriptòmica
 
 ::: {.weekly-paper}
-#### [Dissecting the genomic and transcriptomic basis of heterosis in elite indica-japonica hybrid rice Zheyou 18.](https://doi.org/10.1007/s10142-026-02135-0)
+#### [The miRBase microRNA database: improving the sustainability and quality of microRNA gene annotation.](https://doi.org/10.1093/nar/gkag1249)
 
-<p class="weekly-citation">Cui Y, Lv Y, Jiang R, Wang J. <em>Functional &amp; integrative genomics</em> (2026).</p>
+<p class="weekly-citation">Doran S, Fan Z, Vanek A, Nakano M, Lewis SA, Pramanik D, Axtell MJ, Meyers BC, Griffiths-Jones S. <em>Nucleic acids research</em> (2026).</p>
 
 **Abstract summary (English)**
 
-In this study, we conducted an integrated genomic and transcriptomic analysis of Zheyou 18 and its parental lines (Zhehui 818 and Zhe 08 A) to dissect the genetic and transcriptional basis of its heterosis. Transcriptome profiling of stem and flag leaf tissues demonstrated tissue-specific regulatory patterns: while gene expression in stems predominantly followed additive inheritance, 3,444 genes in leaves exhibited significant transgressive overexpression ([H2P; significantly higher than both parents, FDR ≤ 0.01]), and these genes were notably enriched in plant-pathogen interaction pathways. We propose a dual mechanism for the yield heterosis of Zheyou 18: genomic complementarity, in which superior alleles from both parents are pyramided, and transcriptional innovation, particularly the activation of novel regulatory networks in leaf tissues. This study provides a molecular framework for understanding heterosis in intersubspecific hybrid rice and offers insights for optimizing breeding strategies aimed at high yield and resilience.
+In order to reduce the curation burden of assigning names to microRNA discoveries, we have implemented a semi-automated naming pipeline, backed by curator review. We also describe an increase in small RNAseq datasets collected in miRBase, from 1491 in 33 species in the previous release to 5867 in 101 species. We outline website developments and collaborations to facilitate the sustainable maintenance of RNA databases, including sequence search and literature summaries (with RNAcentral) and family classifications (with Rfam). All miRBase data are publicly and freely available at https://mirbase.org/.
 
 :::
 
 ::: {.weekly-paper}
-#### [Integrated transcriptomic and microbial profiling reveals associations between immune responses and microbiota alterations during GCRV-II infection in the gills of grass carp.](https://doi.org/10.1016/j.fsi.2026.111831)
+#### [Transcriptome analysis of long non-coding RNAs in patients with peripheral artery disease.](https://doi.org/10.1024/0301-1526/a001321)
 
-<p class="weekly-citation">Sun Q, Wang X, Ding G, Cai C, Huo Y, Sun J, Li L, Wei Y, Huo X, Xu Z, Ji W, Kong W. <em>Fish &amp; shellfish immunology</em> (2026).</p>
+<p class="weekly-citation">Zimmermann A, Yundung Y, Geiger M, Rössler F, Pelisek J, Reutersberg B. <em>VASA. Zeitschrift fur Gefasskrankheiten</em> (2026).</p>
 
 **Abstract summary (English)**
 
-The teleost gill mucosa serves as a frontline interface where viral pathogens initiate infection and commensal microbiota establish their residence. In this study, we employed transcriptome profiling and 16S rRNA sequencing to investigate the temporal dynamics of immune responses and gill microbial communities following infection with grass carp reovirus genotype II (GCRV-II). Correlation analyses further revealed significant associations between microbial taxa and gill immune responses. Collectively, this study advances our understanding of the relationship between immune responses and microbial community changes in the teleost gill and provides a theoretical basis for developing health management strategies in aquaculture through gill immune regulation.
+Peripheral arterial disease (PAD) is characterised by atherosclerotic arterial stenosis and occlusion that restricts blood flow to the extremities and heightens cardiovascular risk. This study investigated the differential expression of lncRNAs in PAD patients compared with a healthy aortic reference group. The functions of the newly identified transcripts remain largely unknown. This study emphasises the involvement of lncRNAs in PAD and suggests they may represent promising candidates for future research into disease mechanisms and novel therapeutic strategies.
 
 :::
 
 ::: {.weekly-paper}
-#### [Anti-tumorigenic effects of Linaria repens ethanol extract in breast cancer cell lines: transcriptome analysis and molecular mechanisms.](https://doi.org/10.1007/s10616-026-01092-7)
+#### [Transcriptomic and functional gene analysis of the inhibitory effect of azoxystrobin on sclerotial formation in Rhizoctonia solani.](https://doi.org/10.1002/ps.71477)
 
-<p class="weekly-citation">Sarı ZB, Sarı ME, Aydın B, Durmaz A, Torunoglu EI, Demirel G, Aytar EC. <em>Cytotechnology</em> (2027).</p>
+<p class="weekly-citation">Xiang L, Wang H, Zhang S, Cai L, Luo F, Liu M, Lin M. <em>Pest management science</em> (2026).</p>
 
 **Abstract summary (English)**
 
-This study aimed to investigate the phytochemical composition, antioxidant properties, and cytotoxic potential of Linariarepens ethanol extracts, as well as to integrate transcriptomic data to provide a molecular basis for its metabolic capacity. Cytotoxicity testing showed moderate effects on MDA-MB-231 cells (IC50: 521.53 µg/mL), whereas HEK293 cells exhibited only mild sensitivity at high extract concentrations (1000 µg/mL). Transcriptome analysis revealed substantial treatment-associated alterations in gene expression, including changes in pathways related to cell-cycle regulation, extracellular matrix organization, inflammatory signaling, and cellular stress responses.To validate the transcriptomic findings, key differentially expressed genes (MMP1, CDKN1A, and CXCL8) were orthogonally evaluated via RT-qPCR, which confirmed their statistically significant upregulation (p < 0.05) in both MDA-MB-231 and HEK293 cell lines.The findings, consistent with its phytochemical composition, revealed moderate antioxidant properties, while the moderate cytotoxicity against breast cancer cells represents a novel discovery within the genus. The integration of transcriptomic data with phytochemical and biological activities positions L.repens as a promising candidate for further pharmacological and biotechnological investigations within the Linaria genus.
+Transcriptome sequencing of 36 libraries spanning three developmental stages (mycelial, sclerotial differentiation, and maturation) and four azoxystrobin concentrations (0, 1, 10, and 100 μg/mL) revealed that, in the sclerotial stages, 3674 genes were commonly altered by 10 and 100 μg/mL azoxystrobin stress compared with the control, representing more than 50% of all treatment-induced differentially expressed genes in each comparison. Azoxystrobin upregulated genes involved in mitochondrial reactive oxygen species (ROS) generation (FMN, FAD, ubiquinone) and suppressed glutathione S-transferase genes normally induced during sclerotial maturation, suggesting a potential link between disruption of ROS-redox homeostasis and developmental inhibition. Our results establish azoxystrobin as a chemical probe that uncouples vegetative growth from sclerotial morphogenesis, define a conserved transcriptional stress response linked to ROS imbalance, and identify development-specific gene targets for RNA-based fungicide strategies. Pest Management Science published by John Wiley & Sons Ltd on behalf of Society of Chemical Industry.
 
 :::
 
@@ -111,35 +111,35 @@ This study aimed to investigate the phytochemical composition, antioxidant prope
 ### Tema 5 · Evolució genòmica
 
 ::: {.weekly-paper}
-#### [Absence of the candidate intestinal modifier ortholog Slc6a14 alters the gut microbiome and delays intestinal obstructions in CF mice.](https://doi.org/10.1016/j.jcf.2026.11.008)
+#### [Phylogenomic reconstruction and chromosome-scale genome evolution during lineage diversification in Morchella.](https://doi.org/10.1016/j.ympev.2026.108784)
 
-<p class="weekly-citation">Yeh LE, Olley N, Perez A, Hao S, Kerschner JL, Chan ER, Conlon RA, Hodges CA, Drumm ML. <em>Journal of cystic fibrosis : official journal of the European Cystic Fibrosis Society</em> (2026).</p>
+<p class="weekly-citation">Liu W, Zhang J, Zhang C, Shi X, He P, Zhou B, Liu D, Pérez-Moreno J, Ma X, Zhang Q, Yousif Abdellah YA, Bian Y, Yu F, Cai Y. <em>Molecular phylogenetics and evolution</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Profiling prenatal intestines for Slc6a14 and Cftr expression showed varying expression onset and duration. 16S rRNA analysis of mice show microbiome differences in both alpha and beta diversity across all examined genetic lines and diets. This approach provides an example of how to evaluate modifier candidates and demonstrates the importance of assessing physiologically relevant timepoints. Our studies show that microbiome composition is altered due to SLC6A14 presence or absence and thus biome effects remain plausible obstruction modifiers.
+Here, we generated 18 high-quality Morchella genome assemblies and integrated them with 39 published genomes to establish a 57-genome comparative framework. Across the 57-genome pangenome, 1,575 lineage-biased orthogroups were identified, and chromosome-aware reconciliation demonstrated that lineage-biased repertoires were significantly enriched among AS-associated families after controlling for copy number, prevalence, and multiple-testing effects. Together, our results reveal that Morchella diversification is associated with the coexistence of a conserved chromosome framework and spatially structured gene-repertoire remodeling. These findings highlight chromosome-scale organization as an important evolutionary dimension linking genome architecture and lineage diversification in macroascomycete lineage.
 
 :::
 
 ::: {.weekly-paper}
-#### [Comparative genomics of canine Leptospira interrogans ST17 strains reveals conserved gene content across heterogeneous clinical presentations.](https://doi.org/10.1016/j.vetmic.2026.111292)
+#### [Comparative Genomics of Complete Genomes from Non-Kp1 Species within the Klebsiella pneumoniae Species Complex: A Hidden Reservoir of Carbapenem Resistance and Virulence.](https://doi.org/10.1016/j.ijid.2026.109283)
 
-<p class="weekly-citation">Turlande E, Paz LN, Viana MVC, Brenig B, Azevedo V, Pinna MH. <em>Veterinary microbiology</em> (2026).</p>
+<p class="weekly-citation">Wen H, Huang H, Liu H, Niu J, Fu H, Cheng X, Sun A, She Y, Wang T. <em>International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Leptospira interrogans causes infections ranging from asymptomatic renal carriage to fatal acute disease. The pangenome was open (~6800 gene families), but neither persistent-genome phylogeny nor the gene-content comparisons showed a consistent pattern separating the available genomes by reported clinical category in the analyzed dataset. These findings support the hypothesis that phenotypic variation may involve differential regulation of conserved genes, potentially through pathways such as c-di-GMP signaling, alongside host-related factors. Epigenomic, transcriptomic, and proteomic analyses, coupled with functional studies, are needed to test this hypothesis and elucidate the mechanisms underlying clinical heterogeneity.
+In this study, we analyzed a selected collection of complete genomes to identify genomic determinants associated with antimicrobial resistance (AMR) and virulence across non-Kp1 Klebsiella species. Phylogenomics suggested a genomic overlap across ecological distribution. Carbapenemase genetic environments closely paralleled those found in prevalent Kp1 clones: bla KPC-2 was located within the canonical transposonTn4401; bla NDM-1 was part of a highly conserved genetic array (bla NDM-1 -ble-trpF-dsbD-cutA-groS-groL); and bla OXA-181 was conserved on a disseminated IncX3-type plasmid backbone. These findings suggest that enhanced molecular diagnostics and integrated One Health surveillance are essential to better characterize the dissemination of these species.
 
 :::
 
 ::: {.weekly-paper}
-#### [Coevolving gene networks underlying a phenotypic syndrome revealed via integrating comparative genomic and microevolutionary analyses.](https://doi.org/10.1073/pnas.2607191123)
+#### [OMA orthology in 2027: orthology, ancestral gene repertoires, and comparative genomics at scale.](https://doi.org/10.1093/nar/gkag1229)
 
-<p class="weekly-citation">Baral S, Halali S, Ittonen M, Fischer K, Gotthard K, Wheat CW. <em>Proceedings of the National Academy of Sciences of the United States of America</em> (2026).</p>
+<p class="weekly-citation">Altenhoff A, Vesztrocy AW, Romashchenko N, Kim D, Train C, Pascarelli S, Prieto-Baños S, Kharrazi AY, Gavriilidou A, Haefliger Y, Aldà S, Damen R, Pankin A, James GV, Moi D, Nevers Y, Julca I, Majidian S, Dessimoz C, Glover N. <em>Nucleic acids research</em> (2026).</p>
 
 **Abstract summary (English)**
 
-We tested whether this macroevolutionary scale network predicts microevolutionary dynamics, hypothesizing that this network is the polygenic architecture underlying the diapause syndrome. Analyses revealed that allelic variation in the diapause network is significantly enriched in signatures of local adaptation across latitudes, but only in diapausing species. Thus, we empirically show that diapause evolves through modular, coevolving gene networks, components of which impact intraspecific variation in diapause. Using this integrative perspective on a complex phenotype opens a horizon of inquiry for understanding seasonal adaptation across evolutionary scales, while demonstrating the power of integrating comparative genomics with microevolutionary dynamics to dissect complex phenotypic syndromes.
+OMA is a longstanding resource for inferring and exploring orthologous relationships across the tree of life. Here, we describe recent developments that broaden the comparative genomics information and analyses supported by the OMA ecosystem. We integrated protein structure-aware information across all proteins in OMA, providing structure-derived 3Di representations and structural alignments for hierarchical orthologous groups. Together, these developments provide an integrated framework for studying gene families and genome evolution from sequences, structures, and evolutionary context.
 
 :::
 
@@ -147,35 +147,35 @@ We tested whether this macroevolutionary scale network predicts microevolutionar
 ### Tema 6 · Variació i paleogenòmica
 
 ::: {.weekly-paper}
-#### [CellColocDB: a disease-centred resource linking GWAS loci to genes, cell contexts, and fine-mapping evidence.](https://doi.org/10.1093/nar/gkag1209)
+#### [Single-Cell Sequencing Combined with Genome-Wide Association Studies Reveals Smoking-Associated Key Genes and Putative Downstream Injury Mechanisms in Chronic Obstructive Pulmonary Disease.](https://doi.org/10.2147/copd.s636118)
 
-<p class="weekly-citation">Wu M, Wu L, Yang N, Dong M, Shi X, Li MJ, Huang D. <em>Nucleic acids research</em> (2026).</p>
+<p class="weekly-citation">Wang J, Wang X, Zheng W, Cao X, Wang S, Yuan J. <em>International journal of chronic obstructive pulmonary disease</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Genome-wide association studies (GWAS) have identified disease-associated loci, but linking these signals to molecular mechanisms remains difficult because of linkage disequilibrium and context-dependent genetic regulation. CellColocDB contains 3 572 118 coloc.abf results with PP.H4 > 0.5, including 1 609 418 with PP.H4 ≥ 0.8. Task-specific ABF top SNPs are linked to CAUSALdb2 fine-mapping results from seven methods. Results are available through disease-, QTL context-, gene-, and locus-level views, with regional association tracks and matched variants, and can be queried by gene, genomic region, or GWAS window ID.
+In this study, we integrated single-cell RNA sequencing (scRNA-seq) with genome-wide association studies (GWAS) to identify smoking-associated genes that are associated with the pathogenesis of COPD and to computationally infer the downstream injury mechanisms through which they act. Conclusion Through computational integration, we identified SLC34A2, SDC4, DHCR24, and MGST1 as candidate key genes whose expression in airway epithelial cells is associated with smoking and COPD. Computational analyses suggest that these genes are involved in mitochondrial dysfunction and oxidative stress. These results provide a hypothesis-generating basis for future functional studies and for examining these genes as potential biomarkers, although they do not reveal therapeutic targets.
 
 :::
 
 ::: {.weekly-paper}
-#### [Host genetic variation and osteonecrosis during acute lymphoblastic leukaemia therapy: A time-to-event genome-wide association study.](https://doi.org/10.1111/bjh.70969)
+#### [Genome-Wide Association Study Identifies Novel Loci Exhibiting Additive Resistance to Wheat Streak Mosaic Virus in Soft Winter Wheat.](https://doi.org/10.1094/phyto-08-26-0252-r)
 
-<p class="weekly-citation">Mikkelsen TB, Andres-Jensen L, Abrahamsson J, Conde-Cuevas N, Harila A, Lähteenmäki PM, Niinimäki R, Pronk CJ, Toksvang LN, Ulvmoen A, Vaitkevičienė G, Zimmermann M, Helenius MU, Schmiegelow K. <em>British journal of haematology</em> (2026).</p>
+<p class="weekly-citation">Satterfield K, Jacobs JL, Olson E, Chilvers MI. <em>Phytopathology</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Neither signal showed convincing replication in the validation cohort. Previously reported ON-associated variants and loci also showed no convincing evidence of association in the discovery GWAS, underscoring limited reproducibility across studies. Functional annotation suggested quantitative trait locus effects at the TEX51 locus and regulatory potential for the PYGL-adjacent variant, while exploratory pathway analyses highlighted nuclear factor of activated T cells (NFAT) F2RL1/calcineurin signalling, vascular differentiation, immune receptor signalling, cell-cell adhesion and glycogen metabolism. These findings support ON susceptibility as genetically heterogeneous and identify candidate pathways, particularly NFAT/calcineurin signalling, for future collaborative and functional studies.
+In the Great Plains, wheat streak mosaic virus (WSMV) contributes to yearly yield losses, which has led to the development of resistant hard winter wheat varieties. We conducted a screening of 281 SWW commercial and experimental lines against WSMV infection in a controlled growth chamber environment. When examined in tandem the effects of the QTLs were found to be additive. This study provides a critical first step in identifying WSMV resistance in SWW lines and a foundation for developing resistant varieties to better serve growers' needs in Eastern North America.
 
 :::
 
 ::: {.weekly-paper}
-#### [Leveraging a SNP-based genomic relationship matrix to enhance GWAS for spittlebug resistance and mode of reproduction in tetraploid Urochloa hybrids.](https://doi.org/10.1007/s11032-026-01740-y)
+#### [Multi-trait GWAS-assisted genomic prediction for saline adaptation in rice.](https://doi.org/10.1007/s00122-026-05436-x)
 
-<p class="weekly-citation">Simeão R, Barrios SCL, Meireles KGX, Torres FZV, da Costa Lima Moraes A, Said YLV, Raposo A, Ragalzi E, de Souza AP. <em>Molecular breeding : new strategies in plant improvement</em> (2026).</p>
+<p class="weekly-citation">Chi W, Zhou K, Tian Y, Chen G, Xie X, Liao Z, Dai Z, Wang C, Guo Z, Dong L, Zhu T, Sun Y, Hao Q, Liu Y, Sun Z, Li J, Wang B, Xu D, Sun X, Zhang H, Zhu C, Wang C, Wan J. <em>TAG. Theoretical and applied genetics. Theoretische und angewandte Genetik</em> (2026).</p>
 
 **Abstract summary (English)**
 
-Breeding programs of the tropical grass forage Urochloa demand evaluation of interspecific hybrids obtained by crossing apomictic and sexual tetraploid species of the same agamic complex. Correcting population pedigree and applying a permissive minor allele frequency threshold (MAF≥ 0.05) enabled detection of two dominant damage-resistance loci (qDam-dom1 and qDam-dom2, jointly explaining ~ 48% of the genetic variance) and a third dominant damage locus (qDam-dom3, scaffold S6) identified through model-specific significance testing and an additive locus (qSur-add1) for nymph survival. The three loci associated with apomixis (qApom-dom1, qApom-dom2, and qApom-dom3) mapped independently of the resistance loci. The findings demonstrate that dosage-aware genomic matrix filtering, combined with polyploid-specific association models and permissive MAF thresholds, is essential for dissecting complex traits and accelerating genomic-assisted selection in polyploid Urochloa breeding programs.
+Key message Multi-trait GWAS-assisted genomic prediction enabled the identification of genomic regions associated with saline adaptation in rice, the development of a targeted panel of 5,669 SNPs, and the prioritization of 20 promising donor accessions for salt-tolerance breeding. In this study, we carried out multi-trait GWAS-assisted genomic prediction for saline adaptation in rice. Additionally, independent seedling-stage evaluation under NaCl stress further showed that high-ranking accessions maintained higher shoot fresh weight and shoot dry weight than low-ranking accessions. Together, these results provide field-derived genomic resources, including saline adaptation loci, a practical SNP panel, and prioritized donor germplasm for rice saline tolerance breeding.
 
 :::
 
